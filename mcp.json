@@ -1,0 +1,31 @@
+// {
+//     "servers": [
+//         {
+//             "name": "My First MCP Server",
+//             "transport": {
+//                 "type": "stdio",
+//                 "command": "python",
+//                 "args": [
+//                     "weather_service.py"
+//                 ]
+//             }
+//         }
+//     ]
+// }
+// {
+//     "mcpServers": {
+//         "my-simple-server": {
+//             "command": "python",
+//             "args": [
+//                 "/home/mangoes/mcpmedium/SAMPLES/simple_server.py"
+//             ]
+//         }
+//     }
+// }
+{
+    "mcpServers": {
+        "hf-mcp-server": {
+            "url": "https://huggingface.co/mcp?login"
+        }
+    }
+}

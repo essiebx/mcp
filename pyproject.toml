@@ -1,0 +1,16 @@
+[project]
+name = "mcpmedium"
+version = "0.1.0"
+description = "Add your description here"
+readme = "README.md"
+requires-python = ">=3.12"
+dependencies = [
+    "mcp[cli]>=1.24.0",
+    "requests>=2.32.5",
+]
+
+[tool.uv.workspace]
+members = [
+    "SAMPLES",
+    "Project/backend",
+]
